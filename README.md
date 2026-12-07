@@ -17,6 +17,11 @@ No Discord/OBS/jogo, escolha **CABLE Output** como microfone.
 
 Sem placa de som: `modvoice bench --voice demonio` mede latência e RTF; `modvoice render --voice radio entrada.wav saida.wav` processa um arquivo.
 
+## Atalhos
+
+- Funcionam com o jogo em foco: `Ctrl+Shift+1` a `0` (favoritos 1 a 10), `Ctrl+Shift+N` (voz natural), `Ctrl+Shift+M` (mudo).
+- Com a janela do app em foco: `F1` a `F12` e `Esc` (voz natural).
+
 ## Estrutura
 
 ```

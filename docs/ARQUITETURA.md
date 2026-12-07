@@ -100,14 +100,20 @@ O catálogo (`voices/catalog.json`) exige `source_type`, `license`, `commercial_
 
 **Linguagem do motor:** o protótipo é Python (todo o ecossistema de modelos está lá e a inferência roda em C++ dentro do ONNX Runtime). Se os testes de latência mostrarem jitter do Python (GC/GIL) acima de 5 ms, portar `audio/` + `engine/` para **Rust** (cpal + crate `ort`) mantendo a mesma interface de backend e os mesmos `.onnx`.
 
-## 8. Roteiro
+## 8. Roteiro e estado atual
 
-| Fase | Entrega |
+O diagrama da seção 7 é o plano. Hoje a interface é em Tkinter (`modvoice/ui.py`) e chama o motor direto, sem IPC.
+
+| Item | Estado |
 |---|---|
-| 0 (este esqueleto) | Motor, 14 vozes DSP funcionando, contrato de backend, catálogo com validação de licença, testes |
-| 1 | RVC ONNX ponta a ponta (exportar ContentVec, RMVPE e 1 voz), VB-CABLE, noise suppression, benchmark em 3 GPUs |
-| 2 | UI, atalhos, 10 vozes de dubladores contratados, Beatrice para CPU, instalador |
-| 3 | Driver próprio, "Minha voz" (MeanVC2), loja/catálogo online, macOS |
+| Motor, 14 vozes DSP, contrato de backend, catálogo com validação de licença, testes | feito |
+| RNNoise, interface, atalhos, troca de voz a quente | feito |
+| MeanVC2 e RVC via PyTorch (`rvc_torch`) | feito |
+| Instalador (PyInstaller + Inno Setup + VB-CABLE) | script em `installer/` |
+| RVC em ONNX ponta a ponta (`rvc_onnx`) | pendente: validar a exportação do primeiro modelo |
+| Beatrice v2 para CPU | pendente |
+| Benchmark em 3 GPUs, vozes de dubladores contratados | pendente |
+| Driver próprio, "Minha voz", catálogo online, macOS | futuro |
 
 ## Fontes
 
