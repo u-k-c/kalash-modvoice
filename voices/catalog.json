@@ -1,0 +1,382 @@
+{
+  "version": 1,
+  "voices": [
+    {
+      "id": "natural",
+      "name": "Natural (limpa)",
+      "category": "utilidade",
+      "params": {
+        "chain": []
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "grave",
+      "name": "Grave",
+      "category": "tom",
+      "params": {
+        "chain": [
+          {
+            "fx": "pitch",
+            "semitones": -4
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "gigante",
+      "name": "Gigante",
+      "category": "fantasia",
+      "params": {
+        "chain": [
+          {
+            "fx": "pitch",
+            "semitones": -8
+          },
+          {
+            "fx": "filter",
+            "kind": "lowpass",
+            "freq": 3500
+          },
+          {
+            "fx": "gain",
+            "db": 2
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "agudo",
+      "name": "Agudo",
+      "category": "tom",
+      "params": {
+        "chain": [
+          {
+            "fx": "pitch",
+            "semitones": 4
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "esquilo",
+      "name": "Esquilo",
+      "category": "divertida",
+      "params": {
+        "chain": [
+          {
+            "fx": "pitch",
+            "semitones": 9
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "robo",
+      "name": "Robô",
+      "category": "sci-fi",
+      "params": {
+        "chain": [
+          {
+            "fx": "ringmod",
+            "freq": 55,
+            "mix": 0.85
+          },
+          {
+            "fx": "filter",
+            "kind": "highpass",
+            "freq": 200
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "alien",
+      "name": "Alienígena",
+      "category": "sci-fi",
+      "params": {
+        "chain": [
+          {
+            "fx": "pitch",
+            "semitones": 5
+          },
+          {
+            "fx": "ringmod",
+            "freq": 420,
+            "mix": 0.5
+          },
+          {
+            "fx": "tremolo",
+            "rate": 11,
+            "depth": 0.3
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "radio",
+      "name": "Rádio AM",
+      "category": "ambiente",
+      "params": {
+        "chain": [
+          {
+            "fx": "filter",
+            "kind": "bandpass",
+            "freq": [
+              400,
+              3200
+            ],
+            "order": 3
+          },
+          {
+            "fx": "drive",
+            "gain": 3
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "telefone",
+      "name": "Telefone",
+      "category": "ambiente",
+      "params": {
+        "chain": [
+          {
+            "fx": "filter",
+            "kind": "bandpass",
+            "freq": [
+              300,
+              3400
+            ],
+            "order": 4
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "megafone",
+      "name": "Megafone",
+      "category": "ambiente",
+      "params": {
+        "chain": [
+          {
+            "fx": "filter",
+            "kind": "bandpass",
+            "freq": [
+              600,
+              4000
+            ],
+            "order": 2
+          },
+          {
+            "fx": "drive",
+            "gain": 6
+          },
+          {
+            "fx": "gain",
+            "db": -2
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "caverna",
+      "name": "Caverna",
+      "category": "ambiente",
+      "params": {
+        "chain": [
+          {
+            "fx": "echo",
+            "delay_s": 0.22,
+            "feedback": 0.45,
+            "mix": 0.4
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "fantasma",
+      "name": "Fantasma",
+      "category": "terror",
+      "params": {
+        "chain": [
+          {
+            "fx": "pitch",
+            "semitones": 3
+          },
+          {
+            "fx": "tremolo",
+            "rate": 5,
+            "depth": 0.4
+          },
+          {
+            "fx": "echo",
+            "delay_s": 0.3,
+            "feedback": 0.5,
+            "mix": 0.45
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "demonio",
+      "name": "Demônio",
+      "category": "terror",
+      "params": {
+        "chain": [
+          {
+            "fx": "pitch",
+            "semitones": -10
+          },
+          {
+            "fx": "drive",
+            "gain": 5
+          },
+          {
+            "fx": "ringmod",
+            "freq": 30,
+            "mix": 0.25
+          },
+          {
+            "fx": "gain",
+            "db": -3
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "monstro",
+      "name": "Monstro",
+      "category": "terror",
+      "params": {
+        "chain": [
+          {
+            "fx": "pitch",
+            "semitones": -7
+          },
+          {
+            "fx": "drive",
+            "gain": 3
+          },
+          {
+            "fx": "filter",
+            "kind": "lowpass",
+            "freq": 2500
+          }
+        ]
+      },
+      "tags": [],
+      "source_type": "dsp",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "backend": "dsp"
+    },
+    {
+      "id": "ana-locutora",
+      "name": "Ana (locutora)",
+      "category": "humana",
+      "backend": "rvc_onnx",
+      "params": {
+        "synth_path": "voices/ana/ana_48k.onnx",
+        "contentvec_path": "voices/_shared/contentvec.onnx",
+        "rmvpe_path": "voices/_shared/rmvpe.onnx",
+        "sample_rate": 48000,
+        "hop_s": 0.12,
+        "context_s": 0.6
+      },
+      "source_type": "contracted_actor",
+      "license": "Proprietary-KALASH",
+      "commercial_use": true,
+      "real_person": true,
+      "consent_ref": "CONTRATO-EXEMPLO-0001",
+      "files": {
+        "voices/ana/ana_48k.onnx": ""
+      },
+      "tags": [
+        "exemplo",
+        "feminina",
+        "pt-BR"
+      ]
+    },
+    {
+      "id": "minha-voz",
+      "name": "Minha voz (zero-shot)",
+      "category": "pessoal",
+      "backend": "meanvc2",
+      "params": {
+        "reference_wav": "voices/user/referencia.wav",
+        "chunk_ms": 40
+      },
+      "source_type": "user_own_voice",
+      "license": "user-owned",
+      "commercial_use": true,
+      "tags": [
+        "exemplo"
+      ]
+    }
+  ]
+}

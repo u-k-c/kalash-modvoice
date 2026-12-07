@@ -1,0 +1,38 @@
+[project]
+name = "modvoice"
+version = "0.1.0"
+description = "KALASH ModVoice: alterador de voz em tempo real (Windows primeiro)"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "soxr>=0.4",          # reamostragem streaming de alta qualidade
+  "sounddevice>=0.4.7", # PortAudio: WASAPI (exclusivo), ASIO via build próprio
+  "pyrnnoise>=0.4",     # supressão de ruído RNNoise
+  "soundfile>=0.12",
+  "keyboard>=0.13; sys_platform == 'win32'",  # atalhos globais
+]
+
+[project.optional-dependencies]
+# Escolha UM provider de inferência:
+gpu-nvidia = ["onnxruntime-gpu>=1.20"]        # CUDA / TensorRT EP
+gpu-directml = ["onnxruntime-directml>=1.20"] # AMD / Intel / NVIDIA no Windows
+cpu = ["onnxruntime>=1.20"]
+# Motores neurais (PyTorch). Instale o torch com CUDA antes: ver docs/INSTALAR.md
+neural = ["huggingface_hub>=0.25", "safetensors", "einops", "x-transformers", "torchdiffeq", "librosa",
+          "kokoro>=0.9", "faiss-cpu", "praat-parselmouth", "transformers", "gdown"]
+build = ["pyinstaller>=6"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+modvoice = "modvoice.cli:main"
+
+[project.gui-scripts]
+modvoice-app = "modvoice.ui:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["modvoice*"]

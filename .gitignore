@@ -1,0 +1,38 @@
+# builds
+build/
+dist/
+out/
+installer/Output/
+installer/redist/
+.gradle/
+run/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# modelos e vozes baixados ou gerados no PC
+third_party/
+voices/meanvc2/
+voices/references/
+voices/rvc_samples/
+*.pth
+*.pt
+*.onnx
+*.index
+*.safetensors
+
+# IDE, logs, segredos
+.idea/
+*.iml
+.vscode/
+logs/
+*.log
+.env
+.env.*
+*.token
+*.pem
+*.key
